@@ -5,9 +5,9 @@
 # treefmt-nix feeds the same `treefmt` wrapper the flake's `nix fmt` uses.
 inputs:
   nixpkgs:
-    url: github:NixOS/nixpkgs/391b592eb44808b3bd0cb80bb71b63a5a118b8bb
+    url: github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c
   treefmt-nix:
-    url: github:numtide/treefmt-nix/27b3b12a8e6375f28ebe122f07d230ca5459bbfa
+    url: github:numtide/treefmt-nix/a6b1779a5e91ce6f4533c1dba3317c5f2d71510a
     inputs:
       nixpkgs:
         follows: nixpkgs
